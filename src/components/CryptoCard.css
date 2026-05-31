@@ -1,0 +1,51 @@
+.crypto-card {
+
+  background: white;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+
+  width: 100%;
+
+  box-sizing: border-box;
+}
+
+.crypto-card:hover {
+  transform: translateY(-5px);
+}
+
+.coin-image {
+
+  width: 50px;
+
+  height: 50px;
+}
+
+.coin-info h2 {
+  margin: 0;
+}
+
+.coin-info p {
+  margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+
+  .crypto-card {
+
+    flex-direction: column;
+
+    text-align: center;
+  }
+}

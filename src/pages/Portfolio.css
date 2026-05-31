@@ -1,0 +1,208 @@
+.portfolio-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  color: #fff;
+  background: #0a0f1c;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.controls select,
+.controls input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.controls button {
+  padding: 10px 15px;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* STATS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #111827;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+/* CHART */
+.chart-section {
+  background: #111827;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* HOLDINGS */
+.holdings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.holding-card {
+  background: #0f172a;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* AI FORECAST */
+.timeline-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.step {
+  background: #111827;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.step p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.step span {
+  color: #22c55e;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background: #22c55e33;
+}
+
+/* VALUE */
+.value-highlight {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.portfolio-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* TITLE */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.controls select,
+.controls input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.controls button {
+  padding: 10px 15px;
+  background: #22c55e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* STATS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+/* CHART */
+.chart-section {
+  background: var(--section-bg);
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* HOLDINGS */
+.holdings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.holding-card {
+  background: var(--card-bg);
+  padding: 16px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+/* AI FORECAST */
+.timeline-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.step {
+  background: var(--card-bg);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  min-width: 80px;
+}
+
+.step span {
+  color: #22c55e;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background: #22c55e33;
+}

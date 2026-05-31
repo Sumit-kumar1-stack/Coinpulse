@@ -1,0 +1,60 @@
+.skeleton-card {
+
+  background: #1e293b;
+
+  padding: 20px;
+
+  border-radius: 12px;
+}
+
+.skeleton-image {
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  background: #334155;
+
+  margin: auto;
+
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-text {
+
+  height: 15px;
+
+  background: #334155;
+
+  margin-top: 15px;
+
+  border-radius: 8px;
+
+  animation: pulse 1.5s infinite;
+}
+
+.short {
+
+  width: 60%;
+
+  margin-left: auto;
+
+  margin-right: auto;
+}
+
+@keyframes pulse {
+
+  0% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.5;
+  }
+}
